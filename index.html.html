@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>StudyBoost | Tutor IA</title>
+    <!-- Google Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Barra Lateral -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-rocket"></i>
+                <span>StudyBoost</span>
+            </div>
+            
+            <nav class="menu">
+                <p class="section-title">FERRAMENTAS</p>
+                <button class="menu-item active"><i class="fas fa-comment-dots"></i> Chat Tutor</button>
+                <button class="menu-item"><i class="fas fa-file-alt"></i> Resumos</button>
+                <button class="menu-item"><i class="fas fa-brain"></i> Flashcards</button>
+                <button class="menu-item"><i class="fas fa-tasks"></i> Quizzes</button>
+
+                <p class="section-title" style="margin-top: 20px;">MEUS MATERIAIS</p>
+                <div class="file-list">
+                    <div class="file-item"><i class="fas fa-file-pdf"></i> Biologia_Cap1.pdf</div>
+                    <div class="file-item"><i class="fas fa-file-word"></i> Notas_História.docx</div>
+                </div>
+                <button class="upload-btn"><i class="fas fa-plus"></i> Upload Material</button>
+            </nav>
+
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="Avatar">
+                <div class="user-info">
+                    <p class="user-name">Estudante Boost</p>
+                    <p class="user-status">Plano Pro</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Área de Chat -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h2>Chat com Sparky AI</h2>
+                    <p><span class="status-dot"></span> Online agora</p>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn"><i class="fas fa-ellipsis-v"></i></button>
+                </div>
+            </header>
+
+            <div class="messages-container" id="chatMessages">
+                <div class="message bot">
+                    <div class="message-content">
+                        Olá! Sou o Sparky, o teu assistente do StudyBoost. 👋 <br>
+                        O que vamos estudar hoje? Posso resumir os teus PDFs, criar flashcards ou explicar conceitos.
+                    </div>
+                </div>
+            </div>
+
+            <footer class="input-area">
+                <div class="input-container">
+                    <button class="attach-btn"><i class="fas fa-paperclip"></i></button>
+                    <input type="text" id="userInput" placeholder="Escreve a tua dúvida aqui..." autocomplete="off">
+                    <button id="sendBtn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+                </div>
+                <p class="disclaimer">StudyBoost AI - Demo</p>
+            </footer>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
